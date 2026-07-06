@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leofer Sam Tidalgo | Technical Operations VA, EE & Data Analyst</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        metallicBlack: '#1A1A1A',
+                        deepBlue: '#003366',
+                        gold: '#D4AF37',
+                        lightBg: '#F4F6F8'
+                    },
+                    boxShadow: {
+                        'gold': '0 4px 14px 0 rgba(212, 175, 55, 0.39)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-lightBg text-metallicBlack font-sans antialiased selection:bg-gold selection:text-metallicBlack relative">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-white border-b-4 border-deepBlue shadow-md">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo area -->
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 flex-shrink-0 flex items-center justify-center bg-metallicBlack rounded-md border border-gold p-1">
+                    <img src="logo white.png" alt="Logo" class="object-contain max-h-full max-w-full">
+                </div>
+                <span class="font-extrabold text-lg md:text-xl tracking-tight text-deepBlue uppercase truncate">Leofer Sam Tidalgo</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8 font-semibold text-metallicBlack items-center">
+                <a href="#about" class="hover:text-gold transition-colors duration-300">About</a>
+                <a href="#services" class="hover:text-gold transition-colors duration-300">Services</a>
+                <a href="#experience" class="hover:text-gold transition-colors duration-300">Experience</a>
+                <a href="#toolkit" class="hover:text-gold transition-colors duration-300">Toolkit</a>
+                <a href="#contact" class="bg-gold text-metallicBlack px-6 py-2.5 rounded-sm font-bold shadow-gold hover:bg-deepBlue hover:text-white transition-all duration-300">Let's Talk</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-deepBlue hover:text-gold focus:outline-none">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-white border-b-4 border-deepBlue absolute w-full left-0 top-full shadow-2xl flex flex-col space-y-4 px-6 py-6 font-semibold text-metallicBlack z-40">
+            <a href="#about" class="mobile-link hover:text-gold transition-colors block text-lg">About</a>
+            <a href="#services" class="mobile-link hover:text-gold transition-colors block text-lg">Services</a>
+            <a href="#experience" class="mobile-link hover:text-gold transition-colors block text-lg">Experience</a>
+            <a href="#toolkit" class="mobile-link hover:text-gold transition-colors block text-lg">Toolkit</a>
+            <a href="#contact" class="mobile-link bg-gold text-metallicBlack text-center px-6 py-3 rounded-sm font-bold shadow-gold hover:bg-deepBlue hover:text-white transition-all mt-4">Let's Talk</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-metallicBlack via-[#0d1a26] to-deepBlue text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 30px 30px;"></div>
+        
+        <div class="max-w-6xl mx-auto px-6 py-16 md:py-32 grid md:grid-cols-2 gap-12 items-center relative z-10 text-center md:text-left">
+            <div>
+                <span class="text-gold font-bold uppercase tracking-widest text-xs flex items-center justify-center md:justify-start gap-3 mb-4">
+                    <span class="hidden md:block w-10 h-[2px] bg-gold"></span> 
+                    Operations VA & Data Analyst
+                </span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
+                    Bridging the gap between <span class="text-gold">engineering</span> precision and <span class="text-gold">data-driven</span> clarity.
+                </h1>
+                <p class="mt-6 text-base md:text-lg text-gray-300 leading-relaxed font-medium mx-auto md:mx-0 max-w-lg">
+                    I help fast-growing remote companies and technical teams optimize their systems, clean complex data, and manage workflows without the friction.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-5 justify-center md:justify-start">
+                    <a href="#services" class="bg-gold text-metallicBlack text-center px-8 py-3.5 rounded-sm font-bold shadow-gold hover:bg-white transition-colors duration-300">
+                        View My Services
+                    </a>
+                    <a href="#experience" class="border-2 border-gold text-gold text-center px-8 py-3.5 rounded-sm font-bold hover:bg-gold hover:text-metallicBlack transition-colors duration-300">
+                        See Experience
+                    </a>
+                </div>
+            </div>
+            <div class="flex justify-center md:justify-end mt-8 md:mt-0">
+                <div class="relative p-2 bg-gradient-to-tr from-gold to-deepBlue rounded-lg shadow-2xl max-w-sm transform md:rotate-2 hover:rotate-0 transition-transform duration-500 w-full sm:w-3/4 md:w-full">
+                    <div class="bg-metallicBlack rounded-md overflow-hidden relative">
+                        <img src="ai generated photo of me_2.png" alt="Leofer Sam Tidalgo" class="object-cover w-full h-72 md:h-80 opacity-90 hover:opacity-100 transition-opacity">
+                        <div class="absolute bottom-0 left-0 right-0 bg-deepBlue bg-opacity-90 backdrop-blur-sm p-4 border-t-2 border-gold text-center">
+                            <h4 class="font-bold text-white tracking-wide">Leofer Sam Tidalgo</h4>
+                            <p class="text-xs text-gold font-medium mt-1">Project Coordination • Data • EE</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white py-16 md:py-20 border-b border-gray-200">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-deepBlue mb-6">Professional Summary</h2>
+            <div class="w-20 h-1 bg-gold mx-auto mb-8"></div>
+            <p class="text-base md:text-lg text-metallicBlack leading-relaxed font-medium">
+                Highly adaptable professional with a strong background in electrical engineering, ICT systems management, telecommunications, and government operations. Experienced in data analysis, reporting, system coordination, and technical support. Skilled in managing digital systems, administrative workflows, and delivering accurate outputs in fast-paced environments. Seeking a Virtual Assistant role to apply technical, analytical, and organizational expertise in remote work settings.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-lightBg py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-metallicBlack mb-4">Business Operations Support</h2>
+                <p class="text-base md:text-lg text-gray-600">Leveraging a rigorous <span class="font-bold text-deepBlue">engineering discipline</span> to solve analytical and technical bottlenecks.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-6 md:p-8 rounded-sm border-b-4 border-gold shadow-lg hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-deepBlue text-white rounded-sm flex items-center justify-center text-xl md:text-2xl mb-6 shadow-md">📊</div>
+                    <h3 class="text-lg md:text-xl font-bold text-metallicBlack mb-3">Data Analytics & Reporting</h3>
+                    <p class="text-gray-600 text-sm mb-6 font-medium">Stop drowning in spreadsheets. I turn raw metrics into actionable executive insights.</p>
+                    <ul class="text-sm text-metallicBlack space-y-3 font-semibold">
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Clean & standardize data</li>
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Build KPI trackers</li>
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Power BI / Tableau</li>
+                    </ul>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-6 md:p-8 rounded-sm border-b-4 border-gold shadow-lg hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-deepBlue text-white rounded-sm flex items-center justify-center text-xl md:text-2xl mb-6 shadow-md">⚙️</div>
+                    <h3 class="text-lg md:text-xl font-bold text-metallicBlack mb-3">Technical Operations</h3>
+                    <p class="text-gray-600 text-sm mb-6 font-medium">Fixing digital friction. I audit, organize, and structure internal software platforms.</p>
+                    <ul class="text-sm text-metallicBlack space-y-3 font-semibold">
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Workspace architecture</li>
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Operational SOPs</li>
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Tool troubleshooting</li>
+                    </ul>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white p-6 md:p-8 rounded-sm border-b-4 border-gold shadow-lg hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-deepBlue text-white rounded-sm flex items-center justify-center text-xl md:text-2xl mb-6 shadow-md">🔌</div>
+                    <h3 class="text-lg md:text-xl font-bold text-metallicBlack mb-3">Electrical Engineering</h3>
+                    <p class="text-gray-600 text-sm mb-6 font-medium">Aligning technical schematics and hardware workflows with digital systems.</p>
+                    <ul class="text-sm text-metallicBlack space-y-3 font-semibold">
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Analyze schematics</li>
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> CAD documentation</li>
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Asset coordination</li>
+                    </ul>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-white p-6 md:p-8 rounded-sm border-b-4 border-gold shadow-lg hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-deepBlue text-white rounded-sm flex items-center justify-center text-xl md:text-2xl mb-6 shadow-md">📅</div>
+                    <h3 class="text-lg md:text-xl font-bold text-metallicBlack mb-3">Project Coordination</h3>
+                    <p class="text-gray-600 text-sm mb-6 font-medium">Keeping teams on schedule. I eliminate bottlenecks across time zones.</p>
+                    <ul class="text-sm text-metallicBlack space-y-3 font-semibold">
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Asana / ClickUp mapping</li>
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Asynchronous follow-ups</li>
+                        <li class="flex items-start"><span class="text-gold mr-2">►</span> Stakeholder comms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="bg-white py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-deepBlue mb-12 md:mb-16 text-center">Professional Experience</h2>
+            
+            <div class="space-y-10 md:space-y-12 border-l-4 border-gold pl-6 ml-2 md:pl-8 md:ml-12 relative">
+                
+                <!-- Job 1 -->
+                <div class="relative">
+                    <div class="absolute -left-[38px] md:-left-[46px] top-1 w-6 h-6 bg-metallicBlack rounded-full border-4 border-gold shadow-md"></div>
+                    <div class="bg-lightBg p-5 md:p-6 rounded-sm border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                        <h3 class="text-xl md:text-2xl font-bold text-deepBlue">Municipal ICT Focal/Municipal Statistician</h3>
+                        <p class="text-metallicBlack font-bold mt-2 mb-4 flex flex-col sm:flex-row sm:items-center gap-2 text-sm md:text-base">
+                            <span class="bg-gold text-metallicBlack text-xs px-2 py-1 uppercase tracking-wide inline-block w-fit">2020 - Present</span> 
+                            <span>Municipality of Tubajon</span>
+                        </p>
+                        <ul class="space-y-2 text-metallicBlack font-medium text-sm md:text-base">
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Manage ICT systems and digital infrastructure support for LGU operations</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Conduct statistical data gathering, analysis, and reporting</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Support e-governance and digital transformation programs</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Coordinate ICT concerns across departments</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Prepare reports for municipal planning and decision-making</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative">
+                    <div class="absolute -left-[38px] md:-left-[46px] top-1 w-6 h-6 bg-metallicBlack rounded-full border-4 border-gold shadow-md"></div>
+                    <div class="bg-lightBg p-5 md:p-6 rounded-sm border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                        <h3 class="text-xl md:text-2xl font-bold text-deepBlue">Junior Telco Engineer</h3>
+                        <p class="text-metallicBlack font-bold mt-2 mb-4 flex flex-col sm:flex-row sm:items-center gap-2 text-sm md:text-base">
+                            <span class="bg-gray-200 text-metallicBlack text-xs px-2 py-1 uppercase tracking-wide inline-block w-fit">2019 - 2020</span> 
+                            <span>4Fox Technologies Inc.</span>
+                        </p>
+                        <ul class="space-y-2 text-metallicBlack font-medium text-sm md:text-base">
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Assisted in installation, configuration, and maintenance of telecom systems</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Performed field troubleshooting and network testing</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Prepared technical reports and documentation</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Coordinated with engineering teams for deployments</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="relative">
+                    <div class="absolute -left-[38px] md:-left-[46px] top-1 w-6 h-6 bg-metallicBlack rounded-full border-4 border-gold shadow-md"></div>
+                    <div class="bg-lightBg p-5 md:p-6 rounded-sm border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                        <h3 class="text-xl md:text-2xl font-bold text-deepBlue">Project Engineer</h3>
+                        <p class="text-metallicBlack font-bold mt-2 mb-4 flex flex-col sm:flex-row sm:items-center gap-2 text-sm md:text-base">
+                            <span class="bg-gray-200 text-metallicBlack text-xs px-2 py-1 uppercase tracking-wide inline-block w-fit">2017 - 2018</span> 
+                            <span>Gigatech Inc.</span>
+                        </p>
+                        <ul class="space-y-2 text-metallicBlack font-medium text-sm md:text-base">
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Supervised electrical installation and onsite operations</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Managed workforce scheduling and project tasks</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Ensured compliance with safety, cost, and deadlines</li>
+                            <li class="flex items-start"><span class="text-deepBlue font-bold mr-3 mt-0.5">•</span> Coordinated with contractors and engineers</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Toolkit & Certifications Section -->
+    <section id="toolkit" class="bg-deepBlue text-white py-16 md:py-24 border-t-4 border-gold">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4 text-center">Toolkit & Expertise</h2>
+            <p class="text-gold text-center mb-12 md:mb-16 font-medium">The systems and skills I use to drive efficiency.</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
+                <!-- Technical Skills -->
+                <div class="bg-metallicBlack p-6 md:p-8 rounded-sm border border-gray-800 shadow-2xl relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gold"></div>
+                    <h3 class="text-xl font-bold text-gold mb-6 uppercase tracking-wider flex items-center gap-2">
+                        <span class="text-2xl">💻</span> Technical Skills
+                    </h3>
+                    <ul class="space-y-4 text-sm text-gray-300 font-medium">
+                        <li><strong class="text-white block mb-1">Productivity</strong> Microsoft Office, Google Workspace</li>
+                        <li><strong class="text-white block mb-1">Analytics</strong> Excel, SQL, R, Power BI, Tableau</li>
+                        <li><strong class="text-white block mb-1">Collaboration</strong> Zoom, Microsoft Teams</li>
+                        <li><strong class="text-white block mb-1">Design & Engineering</strong> Canva, AutoCAD</li>
+                    </ul>
+                </div>
+
+                <!-- Core Skills -->
+                <div class="bg-metallicBlack p-6 md:p-8 rounded-sm border border-gray-800 shadow-2xl relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gold"></div>
+                    <h3 class="text-xl font-bold text-gold mb-6 uppercase tracking-wider flex items-center gap-2">
+                        <span class="text-2xl">⚡</span> Core Skills
+                    </h3>
+                    <ul class="space-y-3 text-sm text-gray-300 font-medium">
+                        <li class="flex items-start"><span class="text-gold mr-3">►</span> Virtual Assistance & Admin Support</li>
+                        <li class="flex items-start"><span class="text-gold mr-3">►</span> Data Entry, Cleaning & Reporting</li>
+                        <li class="flex items-start"><span class="text-gold mr-3">►</span> ICT Systems & Digital Operations</li>
+                        <li class="flex items-start"><span class="text-gold mr-3">►</span> Email & Calendar Management</li>
+                        <li class="flex items-start"><span class="text-gold mr-3">►</span> Documentation & Report Writing</li>
+                        <li class="flex items-start"><span class="text-gold mr-3">►</span> Project Coordination</li>
+                        <li class="flex items-start"><span class="text-gold mr-3">►</span> Technical Troubleshooting</li>
+                    </ul>
+                </div>
+
+                <!-- Certifications -->
+                <div class="bg-metallicBlack p-6 md:p-8 rounded-sm border border-gray-800 shadow-2xl relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gold"></div>
+                    <h3 class="text-xl font-bold text-gold mb-6 uppercase tracking-wider flex items-center gap-2">
+                        <span class="text-2xl">🏆</span> Certifications
+                    </h3>
+                    <ul class="space-y-4 text-sm text-white font-semibold">
+                        <li class="bg-[#242424] p-3 rounded-sm border-l-2 border-gold leading-snug">Google Data Analytics Certificate (Data Visualization)</li>
+                        <li class="bg-[#242424] p-3 rounded-sm border-l-2 border-gold leading-snug">Project Management (Foundations, Planning, Initiation)</li>
+                        <li class="bg-[#242424] p-3 rounded-sm border-l-2 border-gold leading-snug">Technical Support Fundamentals</li>
+                        <li class="bg-[#242424] p-3 rounded-sm border-l-2 border-gold leading-snug">AI Fundamentals</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <section id="contact" class="bg-metallicBlack text-white py-16 md:py-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Ready to optimize your systems?</h2>
+            <p class="text-gray-400 mb-10 max-w-xl mx-auto font-medium text-sm md:text-base">Bring engineering precision to your digital operations and projects. Let's discuss how I can support your team.</p>
+            
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12 text-sm md:text-lg bg-[#242424] p-6 md:p-8 rounded-sm border border-gray-800 shadow-xl mb-12 w-full">
+                <div class="flex items-center gap-3 font-semibold w-full md:w-auto justify-center">
+                    <div class="w-10 h-10 rounded-full bg-deepBlue flex items-center justify-center text-gold border border-gold flex-shrink-0">📍</div>
+                    <span>Dinagat Islands, Philippines</span>
+                </div>
+                <div class="flex items-center gap-3 font-semibold w-full md:w-auto justify-center">
+                    <div class="w-10 h-10 rounded-full bg-deepBlue flex items-center justify-center text-gold border border-gold flex-shrink-0">📞</div>
+                    <span>0906 899 9560</span>
+                </div>
+                <div class="flex items-center gap-3 font-semibold text-gold hover:text-white transition-colors cursor-pointer w-full md:w-auto justify-center break-all md:break-normal">
+                    <div class="w-10 h-10 rounded-full bg-deepBlue flex items-center justify-center text-gold border border-gold flex-shrink-0">✉️</div>
+                    <span>tidalgoleofersam@gmail.com</span>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 font-medium gap-4 md:gap-0">
+                <p>&copy; 2026 Leofer Sam Tidalgo. All Rights Reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-gold transition-colors">LinkedIn</a>
+                    <a href="#" class="hover:text-gold transition-colors">Upwork</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            // Toggle menu open/close
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+
+            // Close menu when a link is clicked
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
